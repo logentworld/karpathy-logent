@@ -32,7 +32,7 @@ upstream `skills/karpathy-guidelines/SKILL.md`를 바꾼 뒤에는 아래 명령
 `build/dist/<name>-v<version>.lpg` 하나가 생겨요.
 
 릴리스는 `./scripts/release.sh 1.0.1 'English summary' '한국어 해요체 본문'`으로 수행해요.
-`main`·`logent` 커밋마다 `.github/workflows/plugin-edge.yml`이 `.lpg`를 `edge`에 올려요.
+`./scripts/install-hooks.sh`로 로컬 Git 훅을 활성화해 커밋·푸시 전에 검증하고, `.lpg` 릴리스는 `./scripts/release.sh`로 직접 올려요.
 
 원본 README는 [`README.upstream.md`](README.upstream.md), 출처·변경 내역은 [`NOTICE`](NOTICE),
 고정한 upstream 커밋은 [`UPSTREAM_COMMIT`](UPSTREAM_COMMIT)에 있어요.
