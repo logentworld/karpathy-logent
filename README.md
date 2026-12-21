@@ -6,7 +6,7 @@ Andrej Karpathy의 코딩 지침 스킬 하나를 Logent에 제공하는 동적 
 
 - 플러그인 ID: `com.sleepysoong.logent.karpathy`
 - 스킬: `karpathy-guidelines`
-- 본문: upstream `skills/karpathy-guidelines/SKILL.md`를 빌드 때 `plugins/karpathy/SKILL.md`로 모아요.
+- 본문: upstream `skills/karpathy-guidelines/SKILL.md`를 `./scripts/sync-assets.sh`로 `plugins/karpathy/SKILL.md` 자산에 동기화해요.
 - Termux 없이 자산에서 읽어요.
 
 `logent-plugin.json`을 `scripts/plugin-pack.py build --definition logent-plugin.json`의

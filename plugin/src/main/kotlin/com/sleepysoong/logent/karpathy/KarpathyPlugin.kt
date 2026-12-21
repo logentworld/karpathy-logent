@@ -6,8 +6,8 @@ import com.sleepysoong.logent.plugin.PluginSkill
 /**
  * Andrej Karpathy의 코딩 지침 스킬 하나만 제공해요.
  *
- * 본문은 upstream `skills/karpathy-guidelines/SKILL.md`를 빌드 때 자산으로 모아
- * Termux 없이 읽어요.
+ * 본문은 upstream `skills/karpathy-guidelines/SKILL.md`를 `./scripts/sync-assets.sh`로
+ * `plugins/karpathy/SKILL.md` 자산에 동기화해 Termux 없이 읽어요.
  */
 class KarpathyPlugin : LogentPlugin {
     override val id: String = "com.sleepysoong.logent.karpathy"
